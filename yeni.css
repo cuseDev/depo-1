@@ -1,0 +1,49 @@
+body{
+    background-color:white;
+}
+.yazı-ortalama{
+
+    text-align: center;
+}
+
+.button{
+    
+    border-radius: 4px;
+    
+    transition: 0.3s;
+}
+
+.button:hover{
+    transform: scale(1.2);
+}
+
+.container{
+    display: flex;
+}    
+
+.aqua{
+
+    color: aqua;
+}
+
+.kutu{
+    border-color: rgba(255, 255, 255, 0.966);
+    animation: renkDeğişimi 10s infinite;
+}
+
+@keyframes renkDeğişimi{
+    from{
+        background-color: blue;
+    }
+    to{
+        background-color: white;
+    }
+
+}
+
+
+
+
+
+
+
